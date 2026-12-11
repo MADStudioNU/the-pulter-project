@@ -61,4 +61,4 @@ This keeps track of an important difference between deployments. Below is the co
 > —
 
 ### Explorations
-> * [_Keywords in Hester Pulter’s Poetry: A Glossary_](https://pulterproject-preview-c7ga82m1pzxmbn.netlify.app/#keywords-in-hester-pulters-poetry-a-glossary)
+> —
